@@ -1,0 +1,29 @@
+@use "./src/shared/styles/common.scss";
+@use "./src/feature/header/header.scss";
+
+body {
+	@font-face {
+		font-family: "Lato";
+		font-weight: 400;
+		font-style: normal;
+		src: url("./src/shared/fonts/lato/Lato-Bold.ttf") format("truetype");
+	}
+	@font-face {
+		font-family: "Lato";
+		font-weight: 600;
+		font-style: normal;
+		src: url("./src/shared/fonts/lato/Lato-Bold.ttf") format("truetype");
+	}
+	@font-face {
+		font-family: "Lato";
+		font-weight: 700;
+		font-style: normal;
+		src: url("./src/shared/fonts/lato/Lato-Bold.ttf") format("truetype");
+	}
+	@font-face {
+		font-family: "Lato";
+		font-weight: 900;
+		font-style: normal;
+		src: url("./src/shared/fonts/lato/Lato-Bold.ttf") format("truetype");
+	}
+}

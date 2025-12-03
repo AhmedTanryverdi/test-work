@@ -1,0 +1,99 @@
+@use "@/src/shared/styles/mixins" as m;
+@use "@/src/shared/styles/variables" as v;
+
+.product-card {
+	max-width: 390px;
+	width: 100%;
+	box-shadow: 0px 80px 80px -20px rgba(154, 156, 165, 0.08),
+		0px 30px 24px -10px rgba(154, 156, 165, 0.05),
+		0px 12px 10px -6px rgba(154, 156, 165, 0.04),
+		0px 4px 4px -4px rgba(30, 33, 44, 0.03);
+
+	background-color: v.$white-color;
+	border-radius: 4px;
+
+	&__info {
+		padding: 24px;
+		display: flex;
+		flex-direction: column;
+		row-gap: 20px;
+
+		&-type {
+			@include m.font-base("Lato", 400, 14px, 150%);
+			padding: 1px 8px;
+			border-radius: 4px;
+			color: v.$white-color;
+			display: inline-block;
+			width: max-content;
+
+			&[data-color="green"] {
+				background-color: v.$green-color;
+			}
+
+			&[data-color="blue"] {
+				background-color: v.$blue-color;
+			}
+			&[data-color="blue100"] {
+				background-color: v.$blue100-color;
+			}
+			&[data-color="red100"] {
+				background-color: v.$red100-color;
+			}
+			&[data-color="orange"] {
+				background-color: v.$orange-color;
+			}
+		}
+
+		&-title {
+			@include m.font-base("Lato", 700, 20px, 150%);
+			color: v.$black-color;
+		}
+
+		&-person {
+			display: flex;
+			column-gap: 16px;
+			align-items: center;
+
+			&-price {
+				@include m.font-base("Lato", 700, 18px, 150%);
+				color: v.$red-color;
+
+				&::before {
+					content: "$";
+				}
+
+				&::after {
+					content: "";
+					width: 16px;
+					border-right: 1px solid v.$red-color;
+					position: relative;
+					right: -8px;
+				}
+			}
+
+			&-nameTeacher {
+				@include m.font-base("Lato", 400, 18px, 150%);
+				color: v.$grey-color;
+			}
+		}
+	}
+}
+
+
+@media screen and (max-width: 400px) {
+	.product-card {
+		max-width: 290px;
+		display: flex;
+		justify-content: center;
+		flex-direction: column;
+		&__image {
+			width: 290px;
+			&-item {
+				width: 290px;
+			}
+		}
+		&__info {
+			max-width: 290px;
+		}
+	}
+}

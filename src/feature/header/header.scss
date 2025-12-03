@@ -1,0 +1,31 @@
+@use "@/src/shared/styles/variables" as v;
+@use "@/src/shared/styles/mixins" as m;
+
+.header {
+	.content {
+		max-width: 392px;
+		width: 100%;
+		margin: 0 auto;
+		text-align: center;
+		padding-top: 44px;
+	}
+	&__pre-title {
+		@include m.font-base("Lato", 700, 16px, 150%, 1px);
+		text-transform: uppercase;
+		font-style: normal;
+		color: v.$black-color;
+	}
+
+	&__title {
+		@include m.font-base("Lato", 900, 46px, 130%);
+		font-style: normal;
+		color: v.$black-color;
+		margin-top: 8px;
+	}
+}
+
+@media screen and (max-width: 400px) {
+	.header {
+		//display: none;
+	}
+}
